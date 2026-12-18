@@ -11,7 +11,7 @@ return [
         'sslmode' => 'require',
     ],
     'app' => [
-        'debug'            => false,
+        'debug'            => getenv('APP_DEBUG') === '1',
         'timezone'         => 'Asia/Jakarta',
         'session_lifetime' => 7200,
         'max_login_fails'  => 5,
