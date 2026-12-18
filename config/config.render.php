@@ -25,3 +25,5 @@ return [
         'endpoint'       => 'https://generativelanguage.googleapis.com/v1beta',
     ],
 ];
+ini_set('log_errors', '1');
+ini_set('error_log', 'php://stderr');
